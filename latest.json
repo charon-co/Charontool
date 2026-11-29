@@ -1,10 +1,10 @@
 {
-  "version": "7.0.8",
-  "downloadUrl": "https://github.com/charon-co/Charontool/releases/download/v7.0.8/CharonTool.exe",
-  "releaseUrl": "https://github.com/charon-co/Charontool/releases/tag/v7.0.8",
-  "sha256": "a2372f1b21f15475a25bdfc29cfac7360f6b9cff459cb75236b4d04c63954622",
+  "version": "7.0.9",
+  "downloadUrl": "https://github.com/charon-co/Charontool/releases/download/v7.0.9/CharonTool.exe",
+  "releaseUrl": "https://github.com/charon-co/Charontool/releases/tag/v7.0.9",
+  "sha256": "a4049d7596fd4287581a019703d79a7403ac9c0fd7bd02d66f22de7bc5e0972d",
   "algorithm": "ed25519",
-  "signature": "f08dd8960df95a31f302543a92ac3ff6c7fe80573e92fc34d630ea596ce046f6fefc07f6c5ab09d83e4f891226a066bda19a7bf61cdde56ad5eea2e3f6bf6e01",
+  "signature": "89c7a684a5bf1886aaa83ebfce924874652db40eaf3bc1e64b6e8864e77deafd29b9f6d984c64271e68fb8bd7cdacd855e1275718f9ebee74fa1bd67021ce704",
   "notes": "",
-  "publishedAt": "2026-11-22T15:15:52.301Z"
+  "publishedAt": "2026-11-29T14:31:00.162Z"
 }
