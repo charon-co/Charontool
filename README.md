@@ -4,9 +4,7 @@
 
 <h1>CharonTool</h1>
 
-<p><strong>Desktop Steam Library, Backup &amp; Utility Workspace</strong></p>
-
-<p>Manage your local Steam library, game installations, cloud save backups, depot versions, and diagnostics from a fast, modern Windows desktop workspace.</p>
+<p>A modern, high-performance desktop application for managing Steam game installations, manifests, cloud saves, achievements, and integration utilities.</p>
 
 [![Release](https://img.shields.io/badge/release-v7.1.1-8b5cf6.svg)](https://github.com/charon-co/Charontool/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows-3b82f6.svg)](https://github.com/charon-co/Charontool/releases)
@@ -18,46 +16,32 @@
 
 ---
 
-> [!NOTE]
-> **Personal & Utility Use:** CharonTool is a desktop utility designed for managing local Steam installations, backups, configuration snapshots, and diagnostics. All local settings and session data stay on your machine.
+## Credits
+
+### Tools & Runtimes
+* **[DepotDownloaderMod](https://github.com/GogoVang/DepotDownloaderMod)** by [GogoVang](https://github.com/GogoVang) & [SteamAutoCracks](https://github.com/SteamAutoCracks) (based on [DepotDownloader](https://github.com/SteamRE/DepotDownloader)) — Steam depot downloader with custom manifest and key support.
+* **[OpenSteamTool](https://github.com/OpenSteam001/OpenSteamTool)** by [OpenSteam001](https://github.com/OpenSteam001) — Steam manifest and DLC configuration runtime.
+* **[BetterSteamTools](https://github.com/madoiscool/BetterSteamTools)** by [madoiscool](https://github.com/madoiscool) — Enhanced OpenSteamTool fork with Lua script and config plugin support.
+* **[Steamless](https://github.com/atom0s/Steamless)** by [atom0s](https://github.com/atom0s) — SteamStub binary analysis and compatibility utility.
+* **[SmokeAPI](https://github.com/acidicoala/SmokeAPI)** by [acidicoala](https://github.com/acidicoala) — Steam API proxy and DLC configuration utility.
+* **[SteamAutoCrack](https://github.com/SteamAutoCrack/SteamAutoCrack)** — Automated Steam emulator packaging and configuration tool.
+* **[Goldberg Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)** by [Mr_Goldberg](https://gitlab.com/Mr_Goldberg) — Standalone Steam LAN emulator and save system.
+* **[Steam Achievement Manager (SAM)](https://github.com/gibbed/SteamAchievementManager)** by [Rick (gibbed)](https://github.com/gibbed) — Steam achievement management library (`SAM.API.dll`).
+
+### Services & Providers
+* **[Hubcap Manifest](https://hubcapmanifest.com)** — Steam manifest download API and database.
+* **[Online-Fix.me](https://online-fix.me)** — Multiplayer compatibility fixes and online co-op patches.
+* **[PeronDepot](https://api.perondepot.xyz)** — Steam depot and package archive provider.
+
+### Libraries & Core Utilities
+* **[bytenode](https://github.com/OsamaAbbas/bytenode)** by [Osama Abbas](https://github.com/OsamaAbbas) — V8 bytecode compiler for Node.js.
+* **[simple-vdf](https://github.com/rossengeorgiev/vdf-parser)** by [Rossen Georgiev](https://github.com/rossengeorgiev) — Valve Data Format (VDF / KeyValues) parser.
+* **[7zip-bin](https://github.com/develar/7zip-bin)** by [Vladimir Krivosheev](https://github.com/develar) — Standalone 7-Zip binaries for archive extraction.
 
 ---
 
-## ✨ Key Features
+## ⚖️ License & Disclaimer
 
-- **🎮 Library & Installation Management**
-  - **Local Library Scanner:** Automatically detects Steam directories, installed titles, and local configuration files.
-  - **Quick Controls:** Start, restart, and monitor Steam status directly from the sidebar or floating quick-menu.
-- **📦 Versions, Backups & Sync**
-  - **Version & Depot Browser:** Inspect available depot versions, manage local game files, and verify installations.
-  - **Automatic Script & Config Backups:** Keeps snapshots of local configuration files with one-click backup and restore.
-  - **Cloud & Desktop Sync:** Back up and synchronize your local app data and game save profiles across setups.
-- **🔧 Settings, Diagnostics & Tools**
-  - **System Diagnostics:** Built-in health checks, live operation logs, and automated troubleshooting tools.
-  - **Customizable Workspace:** Configure startup behavior, floating overlay, themes, and notification preferences.
-- **🔒 Verified Auto-Updates**
-  - **Signed Releases:** Every update is verified using **Ed25519** digital signatures and **SHA-256** checksums before applying.
-  - **Seamless In-App Updater:** Check for new versions and update directly from the app without losing settings or backups.
-
----
-
-## 📥 Download & Usage
-
-1. Download the latest **`CharonTool.exe`** from [**Releases**](https://github.com/charon-co/Charontool/releases/latest).
-2. Run **`CharonTool.exe`** directly — it is a portable Windows executable with no installer required.
-3. Join our [**Official Discord**](https://discord.gg/charon) for announcements, support, and community updates.
-
----
-
-## 🧩 Open-Source Libraries & Acknowledgments
-
-- **[Electron](https://www.electronjs.org/)** — Cross-platform desktop application framework.
-- **[bytenode](https://github.com/OsamaAbbas/bytenode)** — V8 bytecode compilation for Node.js.
-- **[simple-vdf](https://github.com/rossengeorgiev/vdf-parser)** — Valve Data Format (VDF / KeyValues) parser.
-- **[7zip-bin](https://github.com/develar/7zip-bin)** — Standalone 7-Zip archive extraction binaries.
-
----
-
-## 📄 License
-
-CharonTool is provided under the [CharonTool Software License & Terms of Use](LICENSE) for personal, non-commercial use.
+* CharonTool is free software provided under the [CharonTool Software License & Terms of Use](LICENSE) for personal, non-commercial use.
+* All third-party tools, trademarks, and logos are property of their respective creators and maintainers.
+* This tool is intended for personal software management and interoperability.
