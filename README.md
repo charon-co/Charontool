@@ -9,7 +9,7 @@
 [![Release](https://img.shields.io/badge/release-v7.1.1-8b5cf6.svg)](https://github.com/charon-co/Charontool/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows-3b82f6.svg)](https://github.com/charon-co/Charontool/releases)
 [![Electron](https://img.shields.io/badge/built%20with-Electron-47848f.svg)](https://www.electronjs.org/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/charon)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/p6mBsnceac)
 [![License](https://img.shields.io/badge/license-Custom-8b5cf6.svg)](LICENSE)
 
 </div>
@@ -47,3 +47,4 @@
 * CharonTool is free software provided under the [CharonTool Software License & Terms of Use](LICENSE) for personal, non-commercial use.
 * All third-party tools, trademarks, and logos are property of their respective creators and maintainers.
 * This tool is intended for personal software management and interoperability.
+
