@@ -24,14 +24,16 @@
 * **[BetterSteamTools](https://github.com/madoiscool/BetterSteamTools)** by [madoiscool](https://github.com/madoiscool) — Enhanced OpenSteamTool fork with Lua script and config plugin support.
 * **[Steamless](https://github.com/atom0s/Steamless)** by [atom0s](https://github.com/atom0s) — SteamStub binary analysis and compatibility utility.
 * **[SmokeAPI](https://github.com/acidicoala/SmokeAPI)** by [acidicoala](https://github.com/acidicoala) — Steam API proxy and DLC configuration utility.
-* **[SteamAutoCrack](https://github.com/SteamAutoCrack/SteamAutoCrack)** — Automated Steam emulator packaging and configuration tool.
-* **[Goldberg Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)** by [Mr_Goldberg](https://gitlab.com/Mr_Goldberg) — Standalone Steam LAN emulator and save system.
+* **[SteamAutoCrack](https://github.com/SteamAutoCracks/SteamAutoCrack)** — Automated Steam emulator packaging and configuration tool.
+* **[Goldberg Emulator](https://gitlab.com/Mr_Goldberg/goldberg_emulator)** by Mr_Goldberg & **[GBE Fork](https://github.com/Detanup01/gbe_fork)** by Detanup01 — Standalone Steam LAN emulator and save system.
 * **[Steam Achievement Manager (SAM)](https://github.com/gibbed/SteamAchievementManager)** by [Rick (gibbed)](https://github.com/gibbed) — Steam achievement management library (`SAM.API.dll`).
 
 ### Services & Providers
-* **[Hubcap Manifest](https://hubcapmanifest.com)** — Steam manifest download API and database.
-* **[Online-Fix.me](https://online-fix.me)** — Multiplayer compatibility fixes and online co-op patches.
-* **[PeronDepot](https://api.perondepot.xyz)** — Steam depot and package archive provider.
+* **[Hubcap Manifest](https://hubcapmanifest.com/)** — Premium Steam manifest download API and database.
+* **[Online-Fix.me](https://online-fix.me/)** — Multiplayer fixes and online co-op patches.
+* **[PeronDepot](https://api.perondepot.online/)** — Steam depot and package archive provider.
+* **[Ryuu](https://generator.ryuu.lol/)** — Premium Manifest Provider.
+* **[Depot Box](https://depotbox.lol/)** — Premium Manifest Provider.
 
 ### Libraries & Core Utilities
 * **[bytenode](https://github.com/OsamaAbbas/bytenode)** by [Osama Abbas](https://github.com/OsamaAbbas) — V8 bytecode compiler for Node.js.
