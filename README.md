@@ -4,7 +4,7 @@
 
 <h1>CharonTool</h1>
 
-[Discord](https://discord.gg/p6mBsnceac) • [Releases](https://github.com/charon-co/Charontool/releases/latest) • [License](LICENSE)
+[Discord](https://discord.gg/p6mBsnceac) • [Website](https://charonhub.vercel.app/) • [Releases](https://github.com/charon-co/Charontool/releases/latest) • [License](LICENSE)
 
 <p>A modern, high-performance Windows desktop application for managing Steam game installations, manifests, cloud saves, achievements, and integration utilities — translated into 24 languages with Ed25519-verified auto-updates.</p>
 
@@ -47,7 +47,7 @@
 
 ## Installation
 
-Download the latest portable `CharonTool.exe` from the [Releases](https://github.com/charon-co/Charontool/releases/latest) page and run it directly — no separate runtime installation required. Future updates are applied automatically with Ed25519 signature verification.
+Download the latest portable `CharonTool.exe` from the [CharonHub website](https://charonhub.vercel.app/) or the [Releases](https://github.com/charon-co/Charontool/releases/latest) page and run it directly — no separate runtime installation required. Future updates are applied automatically with Ed25519 signature verification.
 
 ---
 
